@@ -10,12 +10,12 @@
 		"astro": "astro"
 	},
 	"dependencies": {
-		"@astrojs/react": "7.1.10",
+		"@astrojs/react": "7.1.11",
 		"@astrojs/rss": "4.0.20",
 		"@astrojs/sitemap": "3.7.8",
-		"@astrojs/vercel": "12.0.2",
+		"@astrojs/vercel": "12.0.3",
 		"@vercel/analytics": "2.0.1",
-		"astro": "7.5.2",
+		"astro": "7.5.3",
 		"canvas-confetti": "1.9.4",
 		"mdast-util-to-string": "4.0.0",
 		"react": "19.3.1",

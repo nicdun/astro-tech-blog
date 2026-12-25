@@ -34,7 +34,7 @@
 		"prettier-plugin-astro": "1.1.2",
 		"prettier-plugin-tailwindcss": "0.8.1",
 		"tailwindcss": "4.3.5",
-		"typescript": "6.0.3",
+		"typescript": "7.1.2",
 		"vite": "8.4.5"
 	}
 }
